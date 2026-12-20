@@ -1,0 +1,2 @@
+# daily-cup
+Scrum Project
