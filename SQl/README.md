@@ -1,6 +1,6 @@
-# Daily Cup - Cơ sở dữ liệu (DC-9)
+# Daily Cup - Cơ sở dữ liệu (DC-11)
 
-Thư mục `database/` chứa mã SQL và sơ đồ ERD của hệ thống đặt đồ uống Daily Cup.
+Thư mục `SQL/` chứa mã SQL và sơ đồ ERD của hệ thống đặt đồ uống Daily Cup.
 CSDL dùng **SQL Server**, gồm **10 bảng**, khớp mục 3.4 của báo cáo (Bảng 3.2 và 3.3.1 - 3.3.10).
 
 ## Các tệp
@@ -10,8 +10,7 @@ CSDL dùng **SQL Server**, gồm **10 bảng**, khớp mục 3.4 của báo cáo
 | `schema.sql` | Tạo CSDL `daily_cup`, 10 bảng và ràng buộc |
 | `seed.sql` | Dữ liệu mẫu theo giao diện: 2 tài khoản, 4 danh mục, 3 size, 3 topping, 10 đồ uống, 1 đơn mẫu |
 | `queries.sql` | 10 truy vấn cho thực đơn, tìm kiếm, giá, đơn hàng, doanh thu |
-| `ERD_Daily_Cup.png` | Sơ đồ ERD (ảnh) |
-| `erd.mmd` | Mã nguồn Mermaid của ERD, dùng để vẽ lại khi đổi bảng |
+| `ERD.png` | Sơ đồ ERD (ảnh) |
 
 ## Cách chạy
 
