@@ -5,4 +5,4 @@
 ->DailyCup2.zip
 
 # Sprint 3 - UI đặt hàng, đơn hàng và lịch sử đơn hàng
-->DailyCup3.zp
+->DailyCup3.zip
