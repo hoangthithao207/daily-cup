@@ -1,0 +1,7 @@
+{
+  "name": "daily-cup-api",
+  "private": true,
+  "scripts": { "start": "node --env-file=.env server.js" },
+  "dependencies": { "express": "^4.21.0", "mssql": "^11.0.0" },
+  "engines": { "node": ">=20.6" }
+}
