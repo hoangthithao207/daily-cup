@@ -9,3 +9,4 @@
 
 # Sprint 4 - UI cho admin và các tính năng khác của admin
 ->DailyCup4.zip thêm tài khoản admin, giao diện admin có thêm đồ uống, sửa đồ uống, xóa đồ uống, xác nhận đơn và xem, sửa lịch sử đơn (admin)
+->DailyCup4.1.zip phiên bản cuối cùng: thêm phần thông kế danh cho quản trị
